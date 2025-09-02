@@ -1,0 +1,16 @@
+customer_id,age,income,education,spending_score,membership_years,purchases_per_month,satisfaction_rating
+1,25,35000,Bachelor,65,2,3.2,4.1
+2,35,55000,Master,78,5,4.5,4.6
+3,28,42000,Bachelor,72,3,3.8,4.3
+4,45,75000,PhD,85,8,5.2,4.8
+5,32,48000,Bachelor,69,4,3.9,4.2
+6,29,39000,High School,58,1,2.8,3.8
+7,38,62000,Master,81,6,4.8,4.7
+8,41,68000,Master,79,7,4.3,4.5
+9,26,36000,Bachelor,63,2,3.1,4.0
+10,33,51000,Bachelor,74,4,4.1,4.4
+11,37,59000,Master,77,5,4.6,4.6
+12,43,72000,PhD,83,9,5.0,4.9
+13,30,45000,Bachelor,71,3,3.7,4.3
+14,39,64000,Master,80,6,4.7,4.7
+15,27,38000,High School,61,2,3.0,3.9

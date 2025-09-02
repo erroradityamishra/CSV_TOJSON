@@ -1,0 +1,32 @@
+[
+  {
+    "name": "John Doe",
+    "age": 28,
+    "city": "New York",
+    "salary": 75000
+  },
+  {
+    "name": "Jane Smith",
+    "age": 32,
+    "city": "Los Angeles",
+    "salary": 82000
+  },
+  {
+    "name": "Mike Johnson",
+    "age": 25,
+    "city": "Chicago",
+    "salary": 68000
+  },
+  {
+    "name": "Sarah Wilson",
+    "age": 29,
+    "city": "Houston",
+    "salary": 71000
+  },
+  {
+    "name": "David Brown",
+    "age": 35,
+    "city": "Phoenix",
+    "salary": 79000
+  }
+]
